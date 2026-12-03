@@ -1,0 +1,12 @@
+ssid,bssid,channel,signal_dbm
+HomeNet-2G,AA:BB:CC:00:00:01,1,-48
+Neighbour-A,AA:BB:CC:00:00:02,1,-71
+Cafe-Guest,AA:BB:CC:00:00:03,3,-66
+Neighbour-B,AA:BB:CC:00:00:04,6,-58
+Office-Corp,AA:BB:CC:00:00:05,6,-63
+Neighbour-C,AA:BB:CC:00:00:06,6,-77
+Flat-402,AA:BB:CC:00:00:07,9,-69
+Neighbour-D,AA:BB:CC:00:00:08,11,-81
+HomeNet-5G,AA:BB:CC:00:00:09,36,-52
+Neighbour-A-5G,AA:BB:CC:00:00:0A,44,-74
+Office-Corp-5G,AA:BB:CC:00:00:0B,149,-70

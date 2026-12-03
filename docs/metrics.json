@@ -1,0 +1,33 @@
+{
+  "trained_at": "2026-12-03T15:45:53",
+  "rows": 2000,
+  "features": [
+    "band_ghz",
+    "rssi_dbm",
+    "noise_floor_dbm",
+    "snr_db",
+    "channel_utilization_pct",
+    "retry_rate_pct",
+    "tcp_retransmits",
+    "rtt_ms",
+    "packet_loss_pct"
+  ],
+  "classes": [
+    "Co_Channel_Interference",
+    "Healthy",
+    "TCP_Congestion",
+    "Weak_Signal"
+  ],
+  "throughput": {
+    "mae": 3.529,
+    "rmse": 5.903,
+    "r2": 0.9844,
+    "baseline_mae": 37.983,
+    "cv_mae_mean": 3.713
+  },
+  "diagnosis": {
+    "accuracy": 0.9875,
+    "cv_accuracy_mean": 0.992
+  },
+  "data_note": "Metrics on SYNTHETIC data demonstrate the pipeline, not real-world accuracy."
+}

@@ -1,0 +1,39 @@
+! ===== Cisco Packet Tracer: paste-ready CLI for the WLAN lab =====
+! Open the Router -> CLI tab, press Enter, then paste block by block.
+
+! ---------- ROUTER (e.g. 2911 or ISR4331), hostname R1 ----------
+enable
+configure terminal
+hostname R1
+no ip domain-lookup
+
+interface GigabitEthernet0/0
+ description To-Switch-SW1
+ ip address 192.168.10.1 255.255.255.0
+ no shutdown
+exit
+
+! Addresses .1-.20 are reserved for static devices (router, server, APs)
+ip dhcp excluded-address 192.168.10.1 192.168.10.20
+ip dhcp pool WLAN-CLIENTS
+ network 192.168.10.0 255.255.255.0
+ default-router 192.168.10.1
+ dns-server 8.8.8.8
+exit
+
+end
+write memory
+
+! Verify later with:   show ip dhcp binding     show ip interface brief
+
+! ---------- SWITCH (2960), hostname SW1 ----------
+! enable
+! configure terminal
+! hostname SW1
+! interface vlan 1
+!  ip address 192.168.10.2 255.255.255.0
+!  no shutdown
+! exit
+! ip default-gateway 192.168.10.1
+! end
+! write memory

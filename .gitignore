@@ -1,0 +1,36 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# --- Trained models (re-create with: python src/train_model.py) ---
+models/*.joblib
+models/*.json
+
+# --- Your own live measurements & private captures ---
+data/sample/live_measurements.csv
+data/private/
+*.pcap
+*.pcapng
+*.cap
+wireshark/my_*.csv
+
+# --- Secrets / local config (never commit Wi-Fi passwords!) ---
+.env
+*.key
+*.pem
+secrets.*
+
+# --- OS / editor junk ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# --- Packet Tracer autosaves (a final .pkt is fine to commit if the PSK is a lab-only one) ---
+*.pka~
+*.pkt~
